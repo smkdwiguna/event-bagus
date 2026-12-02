@@ -1,0 +1,17 @@
+{
+    "name": "EventWeb Indonesia",
+    "short_name": "EventWeb",
+    "description": "Platform Tiket & Manajemen Event Terbaik di Indonesia",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#B91C1C",
+    "icons": [
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/3094/3094617.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
